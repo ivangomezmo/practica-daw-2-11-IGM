@@ -1,0 +1,12 @@
+
+# Proteger el panel de administración de WordPress
+
+# Permitir admin-ajax.php para las funciones de WordPress
+<Files "admin-ajax.php">
+    Require all granted
+</Files>
+
+# Restringir el resto del panel a la IP autorizada
+<RequireAll>
+    Require ip TU_IP_ADMIN
+</RequireAll>

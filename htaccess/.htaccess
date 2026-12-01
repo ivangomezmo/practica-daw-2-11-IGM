@@ -1,0 +1,22 @@
+
+# Desactivar listado de directorios
+Options -Indexes
+
+# Proteger archivos sensibles
+<Files "wp-config.php">
+    Require all denied
+</Files>
+
+<Files ".htaccess">
+    Require all denied
+</Files>
+
+# Proteger archivos ocultos
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Proteger archivos de documentación
+<FilesMatch "^(readme\.html|license\.txt)$">
+    Require all denied
+</FilesMatch>
