@@ -1,0 +1,15 @@
+# Variables de entorno y contraseñas
+scripts/.env
+.env
+
+# Copias de seguridad
+*.tar.gz
+*.sql
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
